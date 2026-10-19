@@ -16,12 +16,22 @@ node_modules/
 jspm_packages/
 
 # Environment variables
-.env
 
 # Build output
 dist/
 build/
 
 # IDE files
-.vscode/
 .DS_Store
+
+# Spec & Agent temporary docs
+Tasks.md
+Memory.md
+Handoff.md
+PRD.md
+Architecture.md
+scratch/
+# Stryker mutation testing
+.stryker-tmp/
+reports/mutation/
+config.bat
